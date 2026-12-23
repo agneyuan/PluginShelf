@@ -27,6 +27,13 @@ No separate Python installation is needed. Check your download against [SHA256SU
 
 *Preview with sample data. No audio plugins are bundled.*
 
+## New in 0.1.0
+
+- **Scan changes.** See new and missing files, version changes and metadata edits. Select a row for the full path. A moved file can appear as missing at its original location.
+- **Personal data.** In Settings, back up preferences, favorites, scan paths, maker corrections and the current comparison. Restore saves a copy of your current data first. Reopen the app afterwards. Backups contain local paths and personal information. Keep them private.
+- **Export options.** Hide your computer name, favorites or both. Anonymous lists still include plugin names, versions, aliases and the operating system.
+- **Data protection.** Only one instance of the new app can write to a profile at a time. If a scan folder cannot be read, the app keeps the previous inventory and reports the error.
+
 ## Explore your library
 
 - **Browse by product.** Expand a plugin to inspect the version, architecture, size and path of each installed copy. Mark frequently used plugins as favorites.
@@ -38,6 +45,8 @@ No separate Python installation is needed. Check your download against [SHA256SU
 
 > [!IMPORTANT]
 > Close your DAW, check the paths and back up your files first. Products marked as shared use the same file. Moving, restoring or removing one affects the entire group, even when a filter shows only one product. Favorites and maker corrections also apply to the group.
+
+Hosts that scan subfolders may still discover plugins you set aside.
 
 ## Quick start
 
