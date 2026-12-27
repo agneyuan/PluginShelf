@@ -23,16 +23,17 @@ Moving a session to another computer? Export a plugin list, then drop it into Pl
 
 No separate Python installation is needed. Check your download against [SHA256SUMS.txt](https://github.com/agneyuan/PluginShelf/releases/latest/download/SHA256SUMS.txt). Current builds lack Windows publisher and Apple Developer ID signatures and have not been notarized by Apple. Your system may warn you or block startup.
 
-![Library overview with plugin counts, formats, makers and disk usage](images/overview-en.png)
+![PluginShelf 0.2.4 Studio interface with hardware faceplates, sidebar filters and inspector](images/studio-0.2.4.png)
 
-*Preview with sample data. No audio plugins are bundled.*
+*Real desktop app screenshot. No audio plugins are bundled.*
 
-## New in 0.1.0
+## New in 0.2.4
 
-- **Scan changes.** See new and missing files, version changes and metadata edits. Select a row for the full path. A moved file can appear as missing at its original location.
-- **Personal data.** In Settings, back up preferences, favorites, scan paths, maker corrections and the current comparison. Restore saves a copy of your current data first. Reopen the app afterwards. Backups contain local paths and personal information. Keep them private.
-- **Export options.** Hide your computer name, favorites or both. Anonymous lists still include plugin names, versions, aliases and the operating system.
-- **Data protection.** Only one instance of the new app can write to a profile at a time. If a scan folder cannot be read, the app keeps the previous inventory and reports the error.
+- **All-native Studio UI.** Launch straight into the unified Studio window. **Compare**, **Folders**, **Settings**, set-aside/restore confirmations, move progress and backup restore dialogs are all rebuilt natively in Studio.
+- **60 ultra-flat zero-shadow hardware faceplates.** Dedicated panels for compressors (Digital / Optical / FET / Tube), EQs, reverbs, delays, saturation, modulation, mastering, guitars (6-string), basses (4-string), drums, orchestral sections, keyboards, synths and vocals—still at rest, animated on hover.
+- **Strict instrument vs. effect separation & 8 anodized colorways.** Effect categories use effect panels and instrument categories use instrument panels, with improved model detection (including Ample Sound guitars and basses). Customize per-category or per-plugin styles and 8 high-contrast flat colorways.
+- **Three matched-scale themes & virtualized browsing.** Switch between Deep Blue, Mint Light and Graphite Orange with identical layout geometry, smooth live window resizing, drag-to-select checkboxes and drag-to-sidebar categorization.
+- **Scan reports, backups & privacy-aware exports.** Inspect file-level scan changes, back up and restore preferences, hide computer names or favorites when exporting lists, and keep profile writes single-instance safe.
 
 ## Explore your library
 
@@ -51,7 +52,7 @@ Hosts that scan subfolders may still discover plugins you set aside.
 ## Quick start
 
 1. **Scan.** PluginShelf checks common locations on first launch. Add custom paths in **Folders**. After an update or a folder change, press `F5` to rescan. On Mac, `⌘R` also works.
-2. **Find a plugin.** Press `Ctrl+F` or `⌘F` in **Home** or **Plugins**. Search by name, maker or path, filter by format and expand a product to inspect its files.
+2. **Find and organize.** Press `Ctrl+K` / `⌘K` (or `Ctrl+F` / `⌘F`) to search by name, maker or type, filter by format, inspect file details on the right, or drag plugins onto the sidebar to categorize them.
 3. **Check another computer.** Export a JSON list from **Compare**, then drop it into **Compare** on the second computer. The list carries inventory details only. It does not transfer plugins or licenses.
 
 ## FAQ
