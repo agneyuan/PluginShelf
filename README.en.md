@@ -27,20 +27,20 @@ No separate Python installation is needed. Check your download against [SHA256SU
 
 *Real desktop app screenshot. No audio plugins are bundled.*
 
-## New in 0.2.6
+## New in 0.2.7
 
-- **In-track column drag-to-reorder & List columns ordering.** Drag table headers directly in place with rounded translucent previews and live column swapping (just like File Explorer), or reorder columns via drag / up-down buttons inside the **List columns** dialog with automatic persistence.
-- **Full live Chinese & English Studio UI.** Switching language in **Settings** updates the entire Studio interface—sidebar, library, Settings, Folders, Compare, and native dialogs—immediately without restarting.
-- **Cleaner navigation & sidebar filter clearing.** Click the **Makers** or **Plugin Types** sidebar headers to clear that filter directly; redundant Sort dialog and Local comparison list are removed so **Compare** opens Cross-Computer Comparison straight away.
-- **Windows taskbar pin grouping fix.** Unified runtime process and installer shortcut `AppUserModelID` (`PluginShelf.Desktop.Wave`) to prevent duplicate taskbar icons when pinned (unpin older 0.2.4 pins and re-pin from Start once after updating).
-- **Built on the 0.2.4 all-native Studio.** Unified single-window Studio with 60 ultra-flat hover-animated hardware faceplates, strict instrument vs. effect separation, 8 anodized colorways, three matched-scale themes, virtualized browsing, scan reports, and local backups.
+- **Per-format & per-version shelving, restoring, and removal.** Select individual formats, versions, or all copies before shelving, restoring, or sending files to the Recycle Bin / Trash, reviewing exact file paths up front without touching remaining copies. The Remove action is available from both the inspector and the More menu.
+- **Reveal each installed copy in Finder / File Explorer.** Click the folder button next to any row under **Installed formats** in the inspector to highlight that exact plugin file on disk.
+- **Full-column translucent drag & centered resize dividers.** Dragging a column header slides the entire data column smoothly beneath a translucent header preview with proper left padding in both Chinese and English, centered resize dividers, and consistent minimum column widths.
+- **Cleaner sidebar, inspector & dialogs.** Empty plugin types are automatically hidden in the sidebar with live counts, redundant palette icons are removed, inspector rows align cleanly with matching padding, and dialog close buttons use unified hover-only highlights.
+- **Built on the all-native Studio.** Unified single-window Studio with live Chinese/English switching, 60 ultra-flat hardware faceplates, strict instrument vs. effect separation, three matched-scale themes, virtualized browsing, cross-computer comparison, scan reports, and local backups.
 
 ## Explore your library
 
-- **Browse by product.** Expand a plugin to inspect the version, architecture, size and path of each installed copy. Mark frequently used plugins as favorites.
+- **Browse by product.** Click a plugin to inspect the version, architecture, size, and path of each installed copy in the right-hand inspector, click its folder button to reveal the file on disk, or mark favorites.
 - **Identify makers.** PluginShelf checks local identifiers, copyright details and other formats of the same plugin. An `≈` marks an inferred maker. You can correct it manually.
 - **Compare computers.** Check products, formats, versions and favorites side by side. Copies set aside are excluded from the active inventory.
-- **Set plugins aside.** Move a file into a neighboring `_unused` folder and restore it later. Remove asks the system to send the file to the Recycle Bin or Trash.
+- **Set aside or remove specific copies.** Pick exact formats or versions to move into a neighboring `_unused` folder (restorable anytime) or ask the system to send them to the Recycle Bin or Trash.
 
 **Supported formats** include VST3, VST2, AAX and CLAP on both platforms, plus AU (Audio Units) on macOS.
 
