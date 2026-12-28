@@ -1,0 +1,17 @@
+name: 功能建议 / Feature Request
+description: 提出新功能想法、交互优化或厂商/插件类型识别补充 / Suggest a feature, UX improvement, or plugin recognition rule
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: 想要什么功能或改进 / Feature or improvement
+      description: 请描述你希望新增或调整的功能。
+    validations:
+      required: true
+  - type: textarea
+    id: use_case
+    attributes:
+      label: 使用场景（可选）/ Use case (optional)
+      description: 这个改动可以帮你解决日常整理或换机对比中的什么痛点？
