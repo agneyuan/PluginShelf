@@ -27,13 +27,13 @@ No separate Python installation is needed. Check your download against [SHA256SU
 
 *Real desktop app screenshot. No audio plugins are bundled.*
 
-## New in 0.2.4
+## New in 0.2.6
 
-- **All-native Studio UI.** Launch straight into the unified Studio window. **Compare**, **Folders**, **Settings**, set-aside/restore confirmations, move progress and backup restore dialogs are all rebuilt natively in Studio.
-- **60 ultra-flat zero-shadow hardware faceplates.** Dedicated panels for compressors (Digital / Optical / FET / Tube), EQs, reverbs, delays, saturation, modulation, mastering, guitars (6-string), basses (4-string), drums, orchestral sections, keyboards, synths and vocals—still at rest, animated on hover.
-- **Strict instrument vs. effect separation & 8 anodized colorways.** Effect categories use effect panels and instrument categories use instrument panels, with improved model detection (including Ample Sound guitars and basses). Customize per-category or per-plugin styles and 8 high-contrast flat colorways.
-- **Three matched-scale themes & virtualized browsing.** Switch between Deep Blue, Mint Light and Graphite Orange with identical layout geometry, smooth live window resizing, drag-to-select checkboxes and drag-to-sidebar categorization.
-- **Scan reports, backups & privacy-aware exports.** Inspect file-level scan changes, back up and restore preferences, hide computer names or favorites when exporting lists, and keep profile writes single-instance safe.
+- **In-track column drag-to-reorder & List columns ordering.** Drag table headers directly in place with rounded translucent previews and live column swapping (just like File Explorer), or reorder columns via drag / up-down buttons inside the **List columns** dialog with automatic persistence.
+- **Full live Chinese & English Studio UI.** Switching language in **Settings** updates the entire Studio interface—sidebar, library, Settings, Folders, Compare, and native dialogs—immediately without restarting.
+- **Cleaner navigation & sidebar filter clearing.** Click the **Makers** or **Plugin Types** sidebar headers to clear that filter directly; redundant Sort dialog and Local comparison list are removed so **Compare** opens Cross-Computer Comparison straight away.
+- **Windows taskbar pin grouping fix.** Unified runtime process and installer shortcut `AppUserModelID` (`PluginShelf.Desktop.Wave`) to prevent duplicate taskbar icons when pinned (unpin older 0.2.4 pins and re-pin from Start once after updating).
+- **Built on the 0.2.4 all-native Studio.** Unified single-window Studio with 60 ultra-flat hover-animated hardware faceplates, strict instrument vs. effect separation, 8 anodized colorways, three matched-scale themes, virtualized browsing, scan reports, and local backups.
 
 ## Explore your library
 
