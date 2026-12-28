@@ -1,0 +1,54 @@
+name: 反馈问题 / Bug Report
+description: 报告崩溃、界面异常、扫描识别错误或跨电脑对比问题 / Report a crash, UI glitch, scan or comparison bug
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈！请尽量填写下方信息以便快速复现和修复。
+        **隐私提醒**：请勿直接上传个人备份文件，截图或日志中如有敏感路径建议先打码。
+
+        Thanks for reporting! Please avoid uploading personal backup files or sensitive local paths.
+  - type: dropdown
+    id: platform
+    attributes:
+      label: 系统与安装包类型 / Platform & Package
+      options:
+        - Windows x64 安装版 (Setup.exe)
+        - Windows x64 便携版 (Portable.zip)
+        - macOS Apple Silicon (M 系列 / arm64)
+        - macOS Intel (x86_64)
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: PluginShelf 版本 / App Version
+      description: 可在「设置」右上角或顶部标题栏查看 / Shown in Settings or the top header
+      placeholder: "例如 / e.g. 0.2.6"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: 问题描述与复现步骤 / What happened & steps to reproduce
+      description: 请描述你做了什么操作、实际发生了什么、原本期望发生什么。
+      placeholder: |
+        1. 打开 PluginShelf ...
+        2. 点击 ...
+        3. 实际现象：...
+        4. 期望结果：...
+    validations:
+      required: true
+  - type: input
+    id: plugin_info
+    attributes:
+      label: 涉及的插件格式或名称（可选）/ Plugin format or name (optional)
+      description: 如涉及扫描漏扫、厂商/类型识别不准，请写明插件名与格式（VST3 / VST2 / AU / AAX / CLAP）。
+      placeholder: "例如 / e.g. FabFilter Pro-Q 4 (VST3)"
+  - type: textarea
+    id: extra
+    attributes:
+      label: 截图或补充信息（可选）/ Screenshots or extra context (optional)
+      description: 可以直接把截图或录屏拖到此处。
