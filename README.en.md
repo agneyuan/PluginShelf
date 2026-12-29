@@ -27,20 +27,18 @@ No separate Python installation is needed. Check your download against [SHA256SU
 
 *Real desktop app screenshot. No audio plugins are bundled.*
 
-## New in 0.2.7
+## New in 0.2.8
 
-- **Per-format & per-version shelving, restoring, and removal.** Select individual formats, versions, or all copies before shelving, restoring, or sending files to the Recycle Bin / Trash, reviewing exact file paths up front without touching remaining copies. The Remove action is available from both the inspector and the More menu.
-- **Reveal each installed copy in Finder / File Explorer.** Click the folder button next to any row under **Installed formats** in the inspector to highlight that exact plugin file on disk.
-- **Full-column translucent drag & centered resize dividers.** Dragging a column header slides the entire data column smoothly beneath a translucent header preview with proper left padding in both Chinese and English, centered resize dividers, and consistent minimum column widths.
-- **Cleaner sidebar, inspector & dialogs.** Empty plugin types are automatically hidden in the sidebar with live counts, redundant palette icons are removed, inspector rows align cleanly with matching padding, and dialog close buttons use unified hover-only highlights.
-- **Built on the all-native Studio.** Unified single-window Studio with live Chinese/English switching, 60 ultra-flat hardware faceplates, strict instrument vs. effect separation, three matched-scale themes, virtualized browsing, cross-computer comparison, scan reports, and local backups.
+- **Clear stale entries.** If an uninstalled plugin still appears after a rescan, check the path and choose **Remove from list**. This leaves files on disk untouched.
+- **Tell missing formats from copies set aside.** If the other computer uses VST3 and CLAP and your only local copy is a CLAP file you set aside, only VST3 appears as missing. CLAP appears under **Set aside**.
+- **Look back at scans.** In Studio, open **Settings → Scanner → Scan history** for the last 20 regular scans. When PluginShelf can identify a moved copy, **Moved** shows both paths.
 
 ## Explore your library
 
 - **Browse by product.** Click a plugin to inspect the version, architecture, size, and path of each installed copy in the right-hand inspector, click its folder button to reveal the file on disk, or mark favorites.
 - **Identify makers.** PluginShelf checks local identifiers, copyright details and other formats of the same plugin. An `≈` marks an inferred maker. You can correct it manually.
-- **Compare computers.** Check products, formats, versions and favorites side by side. Copies set aside are excluded from the active inventory.
-- **Set aside or remove specific copies.** Pick exact formats or versions to move into a neighboring `_unused` folder (restorable anytime) or ask the system to send them to the Recycle Bin or Trash.
+- **Compare computers.** Check products, formats, versions and favorites side by side. A format in use here but set aside on the other computer is marked **Set aside there**.
+- **Set aside or remove specific copies.** Select files by format, version and path. Setting a file aside moves it to a `*.PluginShelf-Disabled` folder beside the scan root. Restore it from **Set aside**. Removing an existing file sends it to the system Recycle Bin or Trash.
 
 **Supported formats** include VST3, VST2, AAX and CLAP on both platforms, plus AU (Audio Units) on macOS.
 
@@ -56,6 +54,12 @@ Hosts that scan subfolders may still discover plugins you set aside.
 3. **Check another computer.** Export a JSON list from **Compare**, then drop it into **Compare** on the second computer. The list carries inventory details only. It does not transfer plugins or licenses.
 
 ## FAQ
+
+**Why is an uninstalled plugin still listed?**
+
+PluginShelf opens the last saved inventory. Rescan with `F5` or `⌘R` on Mac. If the entry remains, expand the plugin, check the format and path, and select only the missing copy. Choose Remove and proceed only if the confirmation button says **Remove from list**. If a drive is offline or access is denied, reconnect it or restore access before scanning again.
+
+Removing a missing entry also clears its favorite and manual maker correction. PluginShelf does not search for or delete presets or registry entries.
 
 **Why do the format counts add up to more than the total?**
 
