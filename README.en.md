@@ -27,23 +27,23 @@ No separate Python installation is needed. Check your download against [SHA256SU
 
 *Real desktop app screenshot. No audio plugins are bundled.*
 
-## New in 0.2.8
+## New in 0.2.9
 
-- **Clear stale entries.** If an uninstalled plugin still appears after a rescan, check the path and choose **Remove from list**. This leaves files on disk untouched.
-- **Tell missing formats from copies set aside.** If the other computer uses VST3 and CLAP and your only local copy is a CLAP file you set aside, only VST3 appears as missing. CLAP appears under **Set aside**.
-- **Look back at scans.** In Studio, open **Settings → Scanner → Scan history** for the last 20 regular scans. When PluginShelf can identify a moved copy, **Moved** shows both paths.
+- **Batch actions with grouped format picker.** Select multiple plugins to batch set aside, restore, or delete from the footer bar, context menu, inspector footer, or **More actions**. Copies are grouped by plugin with per-format checkboxes, live selected size, and full path tooltips before the final path review.
+- **Right-click context menu.** Right-click a plugin in list or card view (or press `ContextMenu` / `Shift+F10`) for quick actions—batch actions when clicking inside a multi-selection, or single-plugin actions otherwise.
+- **Cleaner merged version column.** Missing-version placeholders (`—`) from individual formats are omitted when combining versions in the table, avoiding entries like `— / 1.7.0`, while per-file versions in the inspector stay unchanged.
 
 ## Explore your library
 
 - **Browse by product.** Click a plugin to inspect the version, architecture, size, and path of each installed copy in the right-hand inspector, click its folder button to reveal the file on disk, or mark favorites.
-- **Identify makers.** PluginShelf checks local identifiers, copyright details and other formats of the same plugin. An `≈` marks an inferred maker. You can correct it manually.
+- **Identify makers.** PluginShelf checks local identifiers, copyright details and other formats of the same plugin. You can correct the maker manually for plugins that do not share a file.
 - **Compare computers.** Check products, formats, versions and favorites side by side. A format in use here but set aside on the other computer is marked **Set aside there**.
-- **Set aside or remove specific copies.** Select files by format, version and path. Setting a file aside moves it to a `*.PluginShelf-Disabled` folder beside the scan root. Restore it from **Set aside**. Removing an existing file sends it to the system Recycle Bin or Trash.
+- **Set aside or remove specific copies.** Select files across one or multiple plugins by format, version and path. Setting a file aside moves it to a `*.PluginShelf-Disabled` folder beside the scan root. Restore it from **Set aside**. Removing an existing file sends it to the system Recycle Bin or Trash.
 
 **Supported formats** include VST3, VST2, AAX and CLAP on both platforms, plus AU (Audio Units) on macOS.
 
 > [!IMPORTANT]
-> Close your DAW, check the paths and back up your files first. Products marked as shared use the same file. Moving, restoring or removing one affects the entire group, even when a filter shows only one product. Favorites and maker corrections also apply to the group.
+> Close your DAW, check the paths and back up your files first. When several products share a file, moving, restoring or removing it affects the entire group, even when a filter shows only one product. Favorites also apply to the group. You cannot assign separate makers to products in a shared file.
 
 Hosts that scan subfolders may still discover plugins you set aside.
 
