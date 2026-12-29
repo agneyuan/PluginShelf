@@ -27,11 +27,11 @@ No separate Python installation is needed. Check your download against [SHA256SU
 
 *Real desktop app screenshot. No audio plugins are bundled.*
 
-## New in 0.2.9
+## New in 0.2.10
 
-- **Batch actions with grouped format picker.** Select multiple plugins to batch set aside, restore, or delete from the footer bar, context menu, inspector footer, or **More actions**. Copies are grouped by plugin with per-format checkboxes, live selected size, and full path tooltips before the final path review.
-- **Right-click context menu.** Right-click a plugin in list or card view (or press `ContextMenu` / `Shift+F10`) for quick actions—batch actions when clicking inside a multi-selection, or single-plugin actions otherwise.
-- **Cleaner merged version column.** Missing-version placeholders (`—`) from individual formats are omitted when combining versions in the table, avoiding entries like `— / 1.7.0`, while per-file versions in the inspector stay unchanged.
+- **File operations** now recheck scan folders and file status before making changes. Interrupted batches list the reason for failure and the full paths of skipped files.
+- **Manual categories** distinguish products with the same name by plugin ID. Edits and resets also apply when a previously grouped format returns.
+- **Settings recovery** validates backups and improves recovery of custom panels and the plugin list after interruptions. Older versions may lack the information needed to restore panel associations.
 
 ## Explore your library
 
