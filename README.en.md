@@ -10,7 +10,7 @@
   <p><a href="README.md">简体中文</a> · English &nbsp;·&nbsp; <a href="https://github.com/agneyuan/PluginShelf/releases/latest">Release notes</a> &nbsp;·&nbsp; <a href="https://github.com/agneyuan/PluginShelf/issues">Issues</a></p>
 </div>
 
-Moving a session to another computer? Export a plugin list, then drop it into PluginShelf on the second machine. See which plugins are missing, which formats differ and which versions have changed. You can also find an installed file without opening your DAW.
+Moving a session to another computer? Export a plugin list, then import it in PluginShelf on the second machine. See which plugins are missing, which formats differ and which versions have changed. You can also find an installed file without opening your DAW.
 
 ## Download the latest release
 
@@ -27,11 +27,11 @@ No separate Python installation is needed. Check your download against [SHA256SU
 
 *Real desktop app screenshot. No audio plugins are bundled.*
 
-## New in 0.2.10
+## New in 0.2.11
 
-- **File operations** now recheck scan folders and file status before making changes. Interrupted batches list the reason for failure and the full paths of skipped files.
-- **Manual categories** distinguish products with the same name by plugin ID. Edits and resets also apply when a previously grouped format returns.
-- **Settings recovery** validates backups and improves recovery of custom panels and the plugin list after interruptions. Older versions may lack the information needed to restore panel associations.
+- **Update notifications** restore the download popup dialog (with release notes and an option to disable popups) and add a popup toggle in Settings. Turning popups off switches to a bottom notice with a clickable **Settings** jump button; status punctuation is also fixed.
+- **Studio-only interface** removes the legacy Tk canvas UI so Studio is the sole desktop interface, showing a clear native error and exiting cleanly if WebView cannot start.
+- **Category & recovery hardening** preserves manual categories across differing per-format names, isolates shared plugin IDs across manufacturers, and improves recovery from transient startup read failures, corrupt cache/maker files, or repeated interruptions.
 
 ## Explore your library
 
@@ -51,7 +51,7 @@ Hosts that scan subfolders may still discover plugins you set aside.
 
 1. **Scan.** PluginShelf checks common locations on first launch. Add custom paths in **Folders**. After an update or a folder change, press `F5` to rescan. On Mac, `⌘R` also works.
 2. **Find and organize.** Press `Ctrl+K` / `⌘K` (or `Ctrl+F` / `⌘F`) to search by name, maker or type, filter by format, inspect file details on the right, or drag plugins onto the sidebar to categorize them.
-3. **Check another computer.** Export a JSON list from **Compare**, then drop it into **Compare** on the second computer. The list carries inventory details only. It does not transfer plugins or licenses.
+3. **Check another computer.** Export a JSON list from **Compare**, then choose **Import list** in **Compare** on the second computer. The list carries inventory details only. It does not transfer plugins or licenses.
 
 ## FAQ
 
