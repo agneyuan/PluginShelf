@@ -27,11 +27,12 @@ No separate Python installation is needed. Check your download against [SHA256SU
 
 *Real desktop app screenshot. No audio plugins are bundled.*
 
-## New in 0.2.11
+## New in 0.2.12
 
-- **Update notifications** restore the download popup dialog (with release notes and an option to disable popups) and add a popup toggle in Settings. Turning popups off switches to a bottom notice with a clickable **Settings** jump button; status punctuation is also fixed.
-- **Studio-only interface** removes the legacy Tk canvas UI so Studio is the sole desktop interface, showing a clear native error and exiting cleanly if WebView cannot start.
-- **Category & recovery hardening** preserves manual categories across differing per-format names, isolates shared plugin IDs across manufacturers, and improves recovery from transient startup read failures, corrupt cache/maker files, or repeated interruptions.
+- **In-app update downloads** stream the official package for your platform with progress, cancel/retry, browser fallback, and strict `SHA256SUMS.txt` verification, plus platform-specific install guidance.
+- **Custom maker & type management** adds rename/edit and delete controls for custom sidebar makers and types while safely migrating overrides and artwork.
+- **Multi-tags & plugin notes** adds per-plugin tags and notes, batch tag editing, tag filtering, global search matching, backup validation, and crash-safe recovery migration.
+- **Interaction & performance polish** adds virtualized card view for large libraries, full desktop keyboard navigation, multi-monitor / mixed-DPI window placement memory, a numerically sortable **Size** column, and leaner packaging without obsolete legacy UI dependencies.
 
 ## Explore your library
 
