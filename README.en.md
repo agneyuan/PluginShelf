@@ -27,12 +27,12 @@ No separate Python installation is needed. Check your download against [SHA256SU
 
 *Real desktop app screenshot. No audio plugins are bundled.*
 
-## New in 0.2.13
+## New in 0.2.14
 
-- **Zero-risk static metadata extraction** reads plugin descriptions (AU `AudioComponents`, `CFBundleGetInfoString`, PE `FileDescription`, CLAP description) and AAX `PageTable` XML full names and parameter IDs during normal scans without executing plugin binaries.
-- **Accuracy fixes & cross-format unification** fixes alphabetical tie-breaking and AU cross-domain utility/MIDI overrides, unifies missing vendor aliases, and normalizes edition/abbreviation variants across formats.
-- **Upgraded parameter probing & scoring** reads VST3 `IUnitInfo` parameter groups, adds isolated macOS AudioUnit parameter probing (with pre-instantiation bundle verification), preserves trailing-space AU FourCC IDs, and adds confidence-aware scoring.
-- **Built-in offline tags & preset clues** bundles a compact offline plugin ID baseline and reads local NKS / `.vstpreset` category tags as low-weight secondary clues—100% offline.
+- **Rescanning** keeps tags, notes and custom panels with the right product when an installed copy identifies it across format changes. A replacement with a different plugin ID no longer inherits notes from the same path.
+- **Maker edits** preserve the destination product’s manual category unless you choose another one. On startup, PluginShelf checks for interrupted saves and tries to finish them.
+- **Note drafts** are kept in separate paragraphs for review when products merge. The editor prevents duplicate submissions and keeps your input if saving fails.
+- **Audio Units on Mac** now appear in the list of formats for trusted folders. Probing respects both folder and format. Library comparisons preserve trailing spaces in AU identifiers.
 
 ## Explore your library
 
@@ -68,7 +68,7 @@ A compressor installed as both VST3 and AAX counts as one product and appears on
 
 **Does a scan run plugin code?**
 
-A regular scan reads files without running plugins or relying on DAW caches. For incomplete entries, open **Settings → Fill missing info…** and approve trusted folders for one scan. This loads VST3 and CLAP plugins with missing details in a separate process with your user permissions. Only approve folders whose entire contents, including subfolders, you trust.
+A regular scan reads files without running plugins or relying on DAW caches. For incomplete entries, open **Settings → Fill missing info…** and approve trusted folders for one scan. Check the formats listed for each folder. A separate process runs only those formats with your user permissions. Supported formats include VST3 and CLAP, plus AU on macOS. Only approve folders whose entire contents, including subfolders, you trust.
 
 **How do I keep my portable settings?**
 
