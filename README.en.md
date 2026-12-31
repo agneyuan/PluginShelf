@@ -27,12 +27,12 @@ No separate Python installation is needed. Check your download against [SHA256SU
 
 *Real desktop app screenshot. No audio plugins are bundled.*
 
-## New in 0.2.14
+## New in 0.2.15
 
-- **Rescanning** keeps tags, notes and custom panels with the right product when an installed copy identifies it across format changes. A replacement with a different plugin ID no longer inherits notes from the same path.
-- **Maker edits** preserve the destination product’s manual category unless you choose another one. On startup, PluginShelf checks for interrupted saves and tries to finish them.
-- **Note drafts** are kept in separate paragraphs for review when products merge. The editor prevents duplicate submissions and keeps your input if saving fails.
-- **Audio Units on Mac** now appear in the list of formats for trusted folders. Probing respects both folder and format. Library comparisons preserve trailing spaces in AU identifiers.
+- **Faster first scans on Windows.** Scanning 1,443 files on one PC took a median of 9.7 seconds, down from 13.1 seconds over five runs per version. Each run started with an empty app cache and a warm system file cache.
+- **Maker detection.** PluginShelf now identifies the makers of FireMaximizer and RoyalCompressor and preserves existing Waldorf Music names. When a rescan identifies a maker, tags, notes and custom panels stay with the same verified file even if the plugin lacks an ID.
+- **Mac libraries.** Improved grouping across Waldorf PPG formats and architecture detection for VST3 plugins that share a binary with an Audio Unit.
+- **Scan reports.** Empty plugin bundles are listed separately so you can spot incomplete installations.
 
 ## Explore your library
 
