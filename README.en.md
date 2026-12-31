@@ -27,12 +27,11 @@ No separate Python installation is needed. Check your download against [SHA256SU
 
 *Real desktop app screenshot. No audio plugins are bundled.*
 
-## New in 0.2.15
+## New in 0.2.16
 
-- **Faster first scans on Windows.** Scanning 1,443 files on one PC took a median of 9.7 seconds, down from 13.1 seconds over five runs per version. Each run started with an empty app cache and a warm system file cache.
-- **Maker detection.** PluginShelf now identifies the makers of FireMaximizer and RoyalCompressor and preserves existing Waldorf Music names. When a rescan identifies a maker, tags, notes and custom panels stay with the same verified file even if the plugin lacks an ID.
-- **Mac libraries.** Improved grouping across Waldorf PPG formats and architecture detection for VST3 plugins that share a binary with an Audio Unit.
-- **Scan reports.** Empty plugin bundles are listed separately so you can spot incomplete installations.
+- **Smooth update download progress bar.** Replaced the native progress bar in the update dialog and Settings with a compositor-driven track. Unknown-size downloads run a continuous sweep animation, and known-size transfers glide smoothly by exact byte progress.
+- **In-place updates and faster start.** Polling updates the label and progress without remounting the bar or the Cancel button, including when starting a download from Settings. Starting a download switches immediately to the 350 ms poll interval instead of waiting out the 1.8 s idle timer.
+- **Reduced motion support.** Preserves `progressbar` accessibility attributes and respects `prefers-reduced-motion`.
 
 ## Explore your library
 
