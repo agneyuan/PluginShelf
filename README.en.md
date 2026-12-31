@@ -27,12 +27,12 @@ No separate Python installation is needed. Check your download against [SHA256SU
 
 *Real desktop app screenshot. No audio plugins are bundled.*
 
-## New in 0.2.12
+## New in 0.2.13
 
-- **In-app update downloads** stream the official package for your platform with progress, cancel/retry, browser fallback, and strict `SHA256SUMS.txt` verification, plus platform-specific install guidance.
-- **Custom maker & type management** adds rename/edit and delete controls for custom sidebar makers and types while safely migrating overrides and artwork.
-- **Multi-tags & plugin notes** adds per-plugin tags and notes, batch tag editing, tag filtering, global search matching, backup validation, and crash-safe recovery migration.
-- **Interaction & performance polish** adds virtualized card view for large libraries, full desktop keyboard navigation, multi-monitor / mixed-DPI window placement memory, a numerically sortable **Size** column, and leaner packaging without obsolete legacy UI dependencies.
+- **Zero-risk static metadata extraction** reads plugin descriptions (AU `AudioComponents`, `CFBundleGetInfoString`, PE `FileDescription`, CLAP description) and AAX `PageTable` XML full names and parameter IDs during normal scans without executing plugin binaries.
+- **Accuracy fixes & cross-format unification** fixes alphabetical tie-breaking and AU cross-domain utility/MIDI overrides, unifies missing vendor aliases, and normalizes edition/abbreviation variants across formats.
+- **Upgraded parameter probing & scoring** reads VST3 `IUnitInfo` parameter groups, adds isolated macOS AudioUnit parameter probing (with pre-instantiation bundle verification), preserves trailing-space AU FourCC IDs, and adds confidence-aware scoring.
+- **Built-in offline tags & preset clues** bundles a compact offline plugin ID baseline and reads local NKS / `.vstpreset` category tags as low-weight secondary clues—100% offline.
 
 ## Explore your library
 
