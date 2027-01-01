@@ -27,11 +27,11 @@ No separate Python installation is needed. Check your download against [SHA256SU
 
 *Real desktop app screenshot. No audio plugins are bundled.*
 
-## New in 0.2.16
+## New in 0.2.17
 
-- **Smooth update download progress bar.** Replaced the native progress bar in the update dialog and Settings with a compositor-driven track. Unknown-size downloads run a continuous sweep animation, and known-size transfers glide smoothly by exact byte progress.
-- **In-place updates and faster start.** Polling updates the label and progress without remounting the bar or the Cancel button, including when starting a download from Settings. Starting a download switches immediately to the 350 ms poll interval instead of waiting out the 1.8 s idle timer.
-- **Reduced motion support.** Preserves `progressbar` accessibility attributes and respects `prefers-reduced-motion`.
+- **Pure native desktop hosts.** Completely removed legacy UI remnants and Tkinter / Tcl / Tk dependencies. macOS windows, file pickers, clipboard actions, and alerts now run directly on native Cocoa + WebKit; Windows runs directly on native Win32 + WebView2.
+- **Window & multi-DPI improvements.** Improved Windows first-launch centering, cross-monitor DPI drag behavior, and minimum size enforcement, alongside macOS alert activation and batched event pumping.
+- **Lighter downloads.** Removing Tcl/Tk trims about 2–3 MB from every package while keeping all Studio features and legacy profile migration intact.
 
 ## Explore your library
 
